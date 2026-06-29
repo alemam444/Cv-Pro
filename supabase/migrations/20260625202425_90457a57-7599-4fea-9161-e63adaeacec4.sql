@@ -1,0 +1,1 @@
+GRANT SELECT (description, industry, is_verified) ON public.companies TO anon, authenticated;

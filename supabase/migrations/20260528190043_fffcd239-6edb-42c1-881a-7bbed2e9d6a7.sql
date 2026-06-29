@@ -1,0 +1,7 @@
+INSERT INTO public.articles (title, slug, content, category, thumbnail, status) VALUES
+('كيف تكتب سيرة ذاتية احترافية من الصفر', 'how-to-write-cv', E'## مقدمة\n\nمحتوى المقال قيد التحديث...', 'كتابة السيرة الذاتية', 'https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=900&q=80', 'published'),
+('السيرة الذاتية وأنظمة ATS — كيف تتخطى الفلتر الآلي؟', 'ats-resume', E'## مقدمة\n\nمحتوى المقال قيد التحديث...', 'ATS', 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&q=80', 'published'),
+('أخطاء السيرة الذاتية الشائعة — ولماذا لا يردون عليك', 'resume-mistakes', E'## مقدمة\n\nمحتوى المقال قيد التحديث...', 'نصائح', 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=900&q=80', 'published'),
+('كيف تكتب ملخصك المهني بطريقة تشد الانتباه', 'professional-summary', E'## مقدمة\n\nمحتوى المقال قيد التحديث...', 'كتابة السيرة الذاتية', 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=900&q=80', 'published'),
+('المهارات التي يجب إضافتها لسيرتك الذاتية في 2026', 'resume-skills-2026', E'## مقدمة\n\nمحتوى المقال قيد التحديث...', 'مهارات', 'https://images.unsplash.com/photo-1512758017271-d7b84c2113f1?w=900&q=80', 'published')
+ON CONFLICT (slug) DO UPDATE SET thumbnail = EXCLUDED.thumbnail, title = EXCLUDED.title, category = EXCLUDED.category, status = 'published';

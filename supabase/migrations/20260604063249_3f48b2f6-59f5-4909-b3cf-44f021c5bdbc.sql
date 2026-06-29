@@ -1,0 +1,3 @@
+ALTER TABLE public.cvs
+  ADD COLUMN IF NOT EXISTS font_size text NOT NULL DEFAULT 'M',
+  ADD COLUMN IF NOT EXISTS font_family text NOT NULL DEFAULT 'Arial';

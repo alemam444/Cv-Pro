@@ -1,0 +1,1 @@
+ALTER TABLE public.cv_audits ADD COLUMN IF NOT EXISTS current_step text;

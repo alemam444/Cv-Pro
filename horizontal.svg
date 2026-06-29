@@ -1,0 +1,331 @@
+<svg width="595.28" height="841.89" viewBox="0 0 595.28 841.89" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect width="100%" height="100%" fill="white"/>
+<path d="M 0,0 L 595.28,0 C 595.28,0,595.28,0,595.28,0 L 595.28,841.89 C 595.28,841.89,595.28,841.89,595.28,841.89 L 0,841.89 C 0,841.89,0,841.89,0,841.89 L 0,0 C 0,0,0,0,0,0 Z" fill="#ffffff" />
+<path d="M 0,0 L 595.28,0 C 595.28,0,595.28,0,595.28,0 L 595.28,30 C 595.28,30,595.28,30,595.28,30 L 0,30 C 0,30,0,30,0,30 L 0,0 C 0,0,0,0,0,0 Z" fill="#2b87c4" />
+<path d="M 0,811.89 L 595.28,811.89 C 595.28,811.89,595.28,811.89,595.28,811.89 L 595.28,841.89 C 595.28,841.89,595.28,841.89,595.28,841.89 L 0,841.89 C 0,841.89,0,841.89,0,841.89 L 0,811.89 C 0,811.89,0,811.89,0,811.89 Z" fill="#2b87c4" />
+<text x="30" y="75.3125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="25px" fill="#2b87c4" font-weight="bold">Brent&#xA0;</text>
+<text x="102.22900390625" y="75.3125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="25px" fill="#2b87c4" font-weight="bold">Ericson</text>
+<path d="M 30,88.375 L 565.28,88.375 C 565.28,88.375,565.28,88.375,565.28,88.375 L 565.28,88.875 C 565.28,88.875,565.28,88.875,565.28,88.875 L 30,88.875 C 30,88.875,30,88.875,30,88.875 L 30,88.375 C 30,88.375,30,88.375,30,88.375 Z" fill="#e2e2e2" />
+<path d="M 30,108.875 L 190.584,108.875 C 190.584,108.875,190.584,108.875,190.584,108.875 L 190.584,791.89 C 190.584,791.89,190.584,791.89,190.584,791.89 L 30,791.89 C 30,791.89,30,791.89,30,791.89 L 30,108.875 C 30,108.875,30,108.875,30,108.875 Z" fill="#f4f9fc" />
+<text x="40" y="134.0625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="15px" fill="#2b87c4" font-weight="bold">Personal&#xA0;</text>
+<text x="107.529296875" y="134.0625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="15px" fill="#2b87c4" font-weight="bold">details</text>
+<path d="M 40,143.5 L 180.584,143.5 C 180.584,143.5,180.584,143.5,180.584,143.5 L 180.584,144 C 180.584,144,180.584,144,180.584,144 L 40,144 C 40,144,40,144,40,144 L 40,143.5 C 40,143.5,40,143.5,40,143.5 Z" fill="#d8d8d8" />
+<text x="40" y="164.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black" font-weight="bold">Name</text>
+<text x="40" y="177.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">Brent&#xA0;</text>
+<text x="66.6796875" y="177.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">Ericson</text>
+<text x="40" y="201.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black" font-weight="bold">Email&#xA0;</text>
+<text x="69.4580078125" y="201.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black" font-weight="bold">address</text>
+<text x="40" y="215.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">brent</text>
+<text x="62.79296875" y="215.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">.</text>
+<text x="65.5712890625" y="215.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">ericson</text>
+<text x="97.8076171875" y="215.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">@</text>
+<text x="107.958984375" y="215.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">example</text>
+<text x="145.7568359375" y="215.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">.</text>
+<text x="148.53515625" y="215.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">com</text>
+<text x="40" y="239.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black" font-weight="bold">Phone&#xA0;</text>
+<text x="73.3349609375" y="239.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black" font-weight="bold">number</text>
+<text x="40" y="252.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">(</text>
+<text x="43.330078125" y="252.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">333</text>
+<text x="60.0146484375" y="252.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">)&#xA0;</text>
+<text x="66.123046875" y="252.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">876</text>
+<text x="82.8076171875" y="252.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">-</text>
+<text x="86.1376953125" y="252.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">5432</text>
+<text x="40" y="276.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black" font-weight="bold">Address</text>
+<text x="40" y="290.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">Las&#xA0;</text>
+<text x="58.9013671875" y="290.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">Vegas</text>
+<text x="87.255859375" y="290.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">,&#xA0;</text>
+<text x="92.8125" y="290.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">NV</text>
+<text x="40" y="324.1875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="15px" fill="#2b87c4" font-weight="bold">Hard&#xA0;</text>
+<text x="78.34228515625" y="324.1875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="15px" fill="#2b87c4" font-weight="bold">Skills</text>
+<path d="M 40,333.625 L 180.584,333.625 C 180.584,333.625,180.584,333.625,180.584,333.625 L 180.584,334.125 C 180.584,334.125,180.584,334.125,180.584,334.125 L 40,334.125 C 40,334.125,40,334.125,40,334.125 L 40,333.625 C 40,333.625,40,333.625,40,333.625 Z" fill="#d8d8d8" />
+<text x="40" y="354.25" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">Database&#xA0;</text>
+<text x="40" y="368" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">maintenance</text>
+<circle cx="136.834" cy="350.75" r="3.75" fill="#2b87c4"/>
+<circle cx="146.834" cy="350.75" r="3.75" fill="#2b87c4"/>
+<circle cx="156.834" cy="350.75" r="3.75" fill="#2b87c4"/>
+<circle cx="166.834" cy="350.75" r="3.75" fill="#2b87c4"/>
+<circle cx="176.834" cy="350.75" r="3.75" fill="#2b87c4"/>
+<text x="40" y="391.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">Multi</text>
+<text x="61.11328125" y="391.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">-</text>
+<text x="64.443359375" y="391.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">line&#xA0;</text>
+<text x="82.7880859375" y="391.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">telephone&#xA0;</text>
+<text x="40" y="405.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">skills</text>
+<circle cx="136.834" cy="388.25" r="3.75" fill="#2b87c4"/>
+<circle cx="146.834" cy="388.25" r="3.75" fill="#2b87c4"/>
+<circle cx="156.834" cy="388.25" r="3.75" fill="#2b87c4"/>
+<circle cx="166.834" cy="388.25" r="3.75" fill="#2b87c4"/>
+<circle cx="176.834" cy="388.25" r="3.75" fill="#2b87c4"/>
+<text x="40" y="429.25" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">Freshsales</text>
+<circle cx="136.834" cy="425.75" r="3.75" fill="#2b87c4"/>
+<circle cx="146.834" cy="425.75" r="3.75" fill="#2b87c4"/>
+<circle cx="156.834" cy="425.75" r="3.75" fill="#2b87c4"/>
+<circle cx="166.834" cy="425.75" r="3.75" fill="#2b87c4"/>
+<circle cx="176.834" cy="425.75" r="3.75" fill="#2b87c4"/>
+<text x="40" y="453" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">Pipedrive</text>
+<circle cx="136.834" cy="449.5" r="3.75" fill="#2b87c4"/>
+<circle cx="146.834" cy="449.5" r="3.75" fill="#2b87c4"/>
+<circle cx="156.834" cy="449.5" r="3.75" fill="#2b87c4"/>
+<circle cx="166.834" cy="449.5" r="3.75" fill="#2b87c4"/>
+<circle cx="176.834" cy="449.5" r="3.75" fill="#95c3e1"/>
+<text x="40" y="476.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">Netsuite</text>
+<circle cx="136.834" cy="473.25" r="3.75" fill="#2b87c4"/>
+<circle cx="146.834" cy="473.25" r="3.75" fill="#2b87c4"/>
+<circle cx="156.834" cy="473.25" r="3.75" fill="#2b87c4"/>
+<circle cx="166.834" cy="473.25" r="3.75" fill="#2b87c4"/>
+<circle cx="176.834" cy="473.25" r="3.75" fill="#2b87c4"/>
+<text x="40" y="510.5625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="15px" fill="#2b87c4" font-weight="bold">Soft&#xA0;</text>
+<text x="73.3251953125" y="510.5625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="15px" fill="#2b87c4" font-weight="bold">Skills</text>
+<path d="M 40,520 L 180.584,520 C 180.584,520,180.584,520,180.584,520 L 180.584,520.5 C 180.584,520.5,180.584,520.5,180.584,520.5 L 40,520.5 C 40,520.5,40,520.5,40,520.5 L 40,520 C 40,520,40,520,40,520 Z" fill="#d8d8d8" />
+<text x="40" y="540.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">Upselling</text>
+<circle cx="136.834" cy="537.125" r="3.75" fill="#2b87c4"/>
+<circle cx="146.834" cy="537.125" r="3.75" fill="#2b87c4"/>
+<circle cx="156.834" cy="537.125" r="3.75" fill="#2b87c4"/>
+<circle cx="166.834" cy="537.125" r="3.75" fill="#2b87c4"/>
+<circle cx="176.834" cy="537.125" r="3.75" fill="#2b87c4"/>
+<text x="40" y="564.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">Negotiation</text>
+<circle cx="136.834" cy="560.875" r="3.75" fill="#2b87c4"/>
+<circle cx="146.834" cy="560.875" r="3.75" fill="#2b87c4"/>
+<circle cx="156.834" cy="560.875" r="3.75" fill="#2b87c4"/>
+<circle cx="166.834" cy="560.875" r="3.75" fill="#2b87c4"/>
+<circle cx="176.834" cy="560.875" r="3.75" fill="#2b87c4"/>
+<text x="40" y="588.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">Persuasion</text>
+<circle cx="136.834" cy="584.625" r="3.75" fill="#2b87c4"/>
+<circle cx="146.834" cy="584.625" r="3.75" fill="#2b87c4"/>
+<circle cx="156.834" cy="584.625" r="3.75" fill="#2b87c4"/>
+<circle cx="166.834" cy="584.625" r="3.75" fill="#2b87c4"/>
+<circle cx="176.834" cy="584.625" r="3.75" fill="#2b87c4"/>
+<text x="40" y="611.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">Communication</text>
+<circle cx="136.834" cy="608.375" r="3.75" fill="#2b87c4"/>
+<circle cx="146.834" cy="608.375" r="3.75" fill="#2b87c4"/>
+<circle cx="156.834" cy="608.375" r="3.75" fill="#2b87c4"/>
+<circle cx="166.834" cy="608.375" r="3.75" fill="#2b87c4"/>
+<circle cx="176.834" cy="608.375" r="3.75" fill="#2b87c4"/>
+<text x="40" y="635.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">Conflict&#xA0;</text>
+<text x="76.123046875" y="635.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black">resolution</text>
+<circle cx="136.834" cy="632.125" r="3.75" fill="#2b87c4"/>
+<circle cx="146.834" cy="632.125" r="3.75" fill="#2b87c4"/>
+<circle cx="156.834" cy="632.125" r="3.75" fill="#2b87c4"/>
+<circle cx="166.834" cy="632.125" r="3.75" fill="#2b87c4"/>
+<circle cx="176.834" cy="632.125" r="3.75" fill="#2b87c4"/>
+<text x="210.584" y="124.0625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="15px" fill="#2b87c4" font-weight="bold">Summary</text>
+<path d="M 210.584,133.5 L 565.28,133.5 C 565.28,133.5,565.28,133.5,565.28,133.5 L 565.28,134 C 565.28,134,565.28,134,565.28,134 L 210.584,134 C 210.584,134,210.584,134,210.584,134 L 210.584,133.5 C 210.584,133.5,210.584,133.5,210.584,133.5 Z" fill="#e2e2e2" />
+<text x="210.584" y="159.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Energetic&#xA0;</text>
+<text x="255.6084140625" y="159.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">and&#xA0;</text>
+<text x="275.0713046875" y="159.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">driven&#xA0;</text>
+<text x="305.085953125" y="159.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">bilingual&#xA0;</text>
+<text x="344.558609375" y="159.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">customer&#xA0;</text>
+<text x="388.4599765625" y="159.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">service&#xA0;</text>
+<text x="422.9131015625" y="159.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">representative&#xA0;</text>
+<text x="489.0605625" y="159.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">with&#xA0;</text>
+<text x="509.6220859375" y="159.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">4</text>
+<text x="515.1836093750001" y="159.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">+&#xA0;</text>
+<text x="523.8017734375001" y="159.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">years&#xA0;</text>
+<text x="551.0332187500001" y="159.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">of&#xA0;</text>
+<text x="210.584" y="172.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">experience&#xA0;</text>
+<text x="262.28321875" y="172.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">handling&#xA0;</text>
+<text x="302.8740390625" y="172.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">high&#xA0;</text>
+<text x="324.558609375" y="172.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">call&#xA0;</text>
+<text x="342.3418125" y="172.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">volumes&#xA0;</text>
+<text x="382.3564609375" y="172.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">while&#xA0;</text>
+<text x="407.9228671875" y="172.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">maintaining&#xA0;</text>
+<text x="461.843765625" y="172.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">a&#xA0;</text>
+<text x="470.183609375" y="172.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">98%</text>
+<text x="490.1982578125" y="172.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">+&#xA0;</text>
+<text x="498.816421875" y="172.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">satisfaction&#xA0;</text>
+<text x="210.584" y="186.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">rating</text>
+<text x="235.5986484375" y="186.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">,&#xA0;</text>
+<text x="241.1552890625" y="186.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">resolving&#xA0;</text>
+<text x="283.953140625" y="186.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">50</text>
+<text x="295.0761875" y="186.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">+&#xA0;</text>
+<text x="303.6943515625" y="186.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">customer&#xA0;</text>
+<text x="347.59571875" y="186.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">tickets&#xA0;</text>
+<text x="378.7138828125" y="186.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">per&#xA0;</text>
+<text x="395.945328125" y="186.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">week</text>
+<text x="419.2900546875" y="186.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">,&#xA0;</text>
+<text x="424.8466953125" y="186.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">and&#xA0;</text>
+<text x="444.3095859375" y="186.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">training&#xA0;</text>
+<text x="479.8857578125" y="186.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">new&#xA0;</text>
+<text x="501.0088046875" y="186.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">team&#xA0;</text>
+<text x="210.584" y="200.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">members</text>
+<text x="252.2588046875" y="200.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">.&#xA0;</text>
+<text x="257.8154453125" y="200.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Skilled&#xA0;</text>
+<text x="290.0517734375" y="200.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">in&#xA0;</text>
+<text x="300.613296875" y="200.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">using&#xA0;</text>
+<text x="327.2978671875" y="200.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">and&#xA0;</text>
+<text x="346.7607578125" y="200.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">maintaining&#xA0;</text>
+<text x="400.68165625" y="200.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">a&#xA0;</text>
+<text x="409.0215" y="200.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">variety&#xA0;</text>
+<text x="441.2529453125" y="200.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">of&#xA0;</text>
+<text x="452.371109375" y="200.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">inventory&#xA0;</text>
+<text x="495.7256015625" y="200.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">and&#xA0;</text>
+<text x="515.1884921875001" y="200.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">sales&#xA0;</text>
+<text x="210.584" y="214.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">databases</text>
+<text x="256.7314609375" y="214.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">.&#xA0;</text>
+<text x="262.2881015625" y="214.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Excited&#xA0;</text>
+<text x="297.859390625" y="214.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">to&#xA0;</text>
+<text x="308.9775546875" y="214.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">leverage&#xA0;</text>
+<text x="350.11525" y="214.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">photography&#xA0;</text>
+<text x="408.49415625" y="214.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">passion&#xA0;</text>
+<text x="445.74025" y="214.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">and&#xA0;</text>
+<text x="465.203140625" y="214.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">industry&#xA0;</text>
+<text x="502.996109375" y="214.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">experience&#xA0;</text>
+<text x="554.6953281250001" y="214.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">to&#xA0;</text>
+<text x="210.584" y="227.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">join&#xA0;</text>
+<text x="228.9287265625" y="227.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">the&#xA0;</text>
+<text x="245.6084140625" y="227.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Nikon&#xA0;</text>
+<text x="273.953140625" y="227.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">customer&#xA0;</text>
+<text x="317.8545078125" y="227.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">service&#xA0;</text>
+<text x="352.3076328125" y="227.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">team</text>
+<text x="374.539078125" y="227.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">.</text>
+<text x="210.584" y="261.6875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="15px" fill="#2b87c4" font-weight="bold">Work&#xA0;</text>
+<text x="252.25148046875" y="261.6875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="15px" fill="#2b87c4" font-weight="bold">Experience</text>
+<path d="M 210.584,271.125 L 565.28,271.125 C 565.28,271.125,565.28,271.125,565.28,271.125 L 565.28,271.625 C 565.28,271.625,565.28,271.625,565.28,271.625 L 210.584,271.625 C 210.584,271.625,210.584,271.625,210.584,271.625 L 210.584,271.125 C 210.584,271.125,210.584,271.125,210.584,271.125 Z" fill="#e2e2e2" />
+<text x="210.584" y="296.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#333333" font-weight="bold">Customer&#xA0;</text>
+<text x="260.037125" y="296.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#333333" font-weight="bold">Service&#xA0;</text>
+<text x="298.4013828125" y="296.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#333333" font-weight="bold">Representative</text>
+<text x="477.4626171875" y="296.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4" font-weight="bold">Apr&#xA0;</text>
+<text x="497.4626171875" y="296.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4" font-weight="bold">2020&#xA0;</text>
+<text x="522.48703125" y="296.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4" font-weight="bold">-&#xA0;</text>
+<text x="528.5954296875" y="296.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4" font-weight="bold">Present</text>
+<text x="210.584" y="310.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">PGH&#xA0;</text>
+<text x="235.0322421875" y="310.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">Photo&#xA0;</text>
+<text x="263.943375" y="310.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">Supply&#xA0;</text>
+<text x="297.2978671875" y="310.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">Co</text>
+<text x="310.0810703125" y="310.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">.</text>
+<text x="312.859390625" y="310.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">,&#xA0;</text>
+<text x="318.41603125" y="310.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">Las&#xA0;</text>
+<text x="337.3173984375" y="310.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">Vegas</text>
+<text x="365.671890625" y="310.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">,&#xA0;</text>
+<text x="371.22853125" y="310.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">NV</text>
+<text x="230.584" y="324.25" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Resolved&#xA0;</text>
+<text x="275.0517734375" y="324.25" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">20</text>
+<text x="286.1748203125" y="324.25" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">+&#xA0;</text>
+<text x="294.792984375" y="324.25" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">customer&#xA0;</text>
+<text x="338.6943515625" y="324.25" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">questions/issues&#xA0;</text>
+<text x="415.4033359375" y="324.25" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">per&#xA0;</text>
+<text x="432.63478125" y="324.25" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">day&#xA0;</text>
+<text x="451.5361484375" y="324.25" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">with&#xA0;</text>
+<text x="472.097671875" y="324.25" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">a&#xA0;</text>
+<text x="480.437515625" y="324.25" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">98%&#xA0;</text>
+<text x="503.230484375" y="324.25" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">satisfaction&#xA0;</text>
+<circle cx="220.584" cy="321.25" r="2" fill="#000000"/>
+<text x="230.584" y="338" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">rating</text>
+<text x="230.584" y="351.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Onboarded&#xA0;</text>
+<text x="283.4013828125" y="351.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">and&#xA0;</text>
+<text x="302.8642734375" y="351.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">trained&#xA0;</text>
+<text x="336.218765625" y="351.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">4&#xA0;</text>
+<text x="344.558609375" y="351.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">new&#xA0;</text>
+<text x="365.68165625" y="351.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">representatives</text>
+<circle cx="220.584" cy="348.75" r="2" fill="#000000"/>
+<text x="230.584" y="365.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Implemented&#xA0;</text>
+<text x="291.1699375" y="365.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">new&#xA0;</text>
+<text x="312.292984375" y="365.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">automated&#xA0;</text>
+<text x="362.3271640625" y="365.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">phone&#xA0;</text>
+<text x="392.9131015625" y="365.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">menu&#xA0;</text>
+<text x="420.7060703125" y="365.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">to&#xA0;</text>
+<text x="431.824234375" y="365.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">streamline&#xA0;</text>
+<text x="480.730484375" y="365.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">customer&#xA0;</text>
+<text x="524.6318515625001" y="365.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">service&#xA0;</text>
+<circle cx="220.584" cy="362.5" r="2" fill="#000000"/>
+<text x="230.584" y="379.25" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">requests</text>
+<text x="210.584" y="403" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#333333" font-weight="bold">Customer&#xA0;</text>
+<text x="260.037125" y="403" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#333333" font-weight="bold">Service&#xA0;</text>
+<text x="298.4013828125" y="403" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#333333" font-weight="bold">Representative</text>
+<text x="469.6696484375" y="403" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4" font-weight="bold">May&#xA0;</text>
+<text x="491.90109375" y="403" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4" font-weight="bold">2017&#xA0;</text>
+<text x="516.9255078125" y="403" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4" font-weight="bold">-&#xA0;</text>
+<text x="523.03390625" y="403" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4" font-weight="bold">Apr&#xA0;</text>
+<text x="543.03390625" y="403" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4" font-weight="bold">2020</text>
+<text x="210.584" y="416.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">Cavendish&#xA0;</text>
+<text x="260.613296875" y="416.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">Flatware&#xA0;</text>
+<text x="301.73634375" y="416.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">Company</text>
+<text x="344.5341953125" y="416.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">,&#xA0;</text>
+<text x="350.0908359375" y="416.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">Las&#xA0;</text>
+<text x="368.992203125" y="416.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">Vegas</text>
+<text x="397.3466953125" y="416.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">,&#xA0;</text>
+<text x="402.9033359375" y="416.75" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">NV</text>
+<text x="230.584" y="430.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Educated&#xA0;</text>
+<text x="275.6181796875" y="430.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">potential&#xA0;</text>
+<text x="316.2041171875" y="430.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">customers&#xA0;</text>
+<text x="365.105484375" y="430.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">about&#xA0;</text>
+<text x="392.90821875" y="430.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Cavendish's&#xA0;</text>
+<text x="449.8466953125" y="430.5" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">products</text>
+<circle cx="220.584" cy="427.5" r="2" fill="#000000"/>
+<text x="230.584" y="444.25" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Resolved&#xA0;</text>
+<text x="275.0517734375" y="444.25" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">50</text>
+<text x="286.1748203125" y="444.25" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">+&#xA0;</text>
+<text x="294.792984375" y="444.25" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">tickets&#xA0;</text>
+<text x="325.9111484375" y="444.25" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">per&#xA0;</text>
+<text x="343.14259375" y="444.25" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">week</text>
+<circle cx="220.584" cy="441.25" r="2" fill="#000000"/>
+<text x="230.584" y="458" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Built&#xA0;</text>
+<text x="252.8154453125" y="458" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">brand&#xA0;</text>
+<text x="281.1699375" y="458" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">trust&#xA0;</text>
+<text x="303.3965" y="458" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">and&#xA0;</text>
+<text x="322.859390625" y="458" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">authority&#xA0;</text>
+<text x="363.992203125" y="458" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">by&#xA0;</text>
+<text x="377.332046875" y="458" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">providing&#xA0;</text>
+<text x="420.691421875" y="458" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">efficient&#xA0;</text>
+<text x="457.9326328125" y="458" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">customer&#xA0;</text>
+<text x="501.834" y="458" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">service</text>
+<circle cx="220.584" cy="455" r="2" fill="#000000"/>
+<text x="210.584" y="491.8125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="15px" fill="#2b87c4" font-weight="bold">Education</text>
+<path d="M 210.584,501.25 L 565.28,501.25 C 565.28,501.25,565.28,501.25,565.28,501.25 L 565.28,501.75 C 565.28,501.75,565.28,501.75,565.28,501.75 L 210.584,501.75 C 210.584,501.75,210.584,501.75,210.584,501.75 L 210.584,501.25 C 210.584,501.25,210.584,501.25,210.584,501.25 Z" fill="#e2e2e2" />
+<text x="210.584" y="526.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#333333" font-weight="bold">Bachelor&#xA0;</text>
+<text x="256.1552890625" y="526.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#333333" font-weight="bold">of&#xA0;</text>
+<text x="268.3720859375" y="526.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#333333" font-weight="bold">Science</text>
+<text x="306.1748203125" y="526.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#333333" font-weight="bold">,&#xA0;</text>
+<text x="311.7314609375" y="526.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#333333" font-weight="bold">Business&#xA0;</text>
+<text x="210.584" y="540.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#333333" font-weight="bold">Administration</text>
+<text x="210.584" y="554.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">University&#xA0;</text>
+<text x="257.2588046875" y="554.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">of&#xA0;</text>
+<text x="268.37696875" y="554.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">Nevada</text>
+<text x="302.8447421875" y="554.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">,&#xA0;</text>
+<text x="308.4013828125" y="554.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">Las&#xA0;</text>
+<text x="327.30275" y="554.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">Vegas</text>
+<text x="355.6572421875" y="554.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">,&#xA0;</text>
+<text x="361.2138828125" y="554.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">Las&#xA0;</text>
+<text x="380.11525" y="554.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">Vegas</text>
+<text x="408.4697421875" y="554.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">,&#xA0;</text>
+<text x="414.0263828125" y="554.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#2b87c4">NV</text>
+<text x="230.584" y="568.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Graduated&#xA0;</text>
+<text x="280.6181796875" y="568.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Summa&#xA0;</text>
+<text x="317.849625" y="568.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Cum&#xA0;</text>
+<text x="341.7412265625" y="568.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Laude&#xA0;</text>
+<text x="372.3271640625" y="568.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">in&#xA0;</text>
+<text x="382.8886875" y="568.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">May&#xA0;</text>
+<text x="404.558609375" y="568.125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">2017</text>
+<circle cx="220.584" cy="565.125" r="2" fill="#000000"/>
+<text x="210.584" y="601.9375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="15px" fill="#2b87c4" font-weight="bold">Languages</text>
+<path d="M 210.584,611.375 L 565.28,611.375 C 565.28,611.375,565.28,611.375,565.28,611.375 L 565.28,611.875 C 565.28,611.875,565.28,611.875,565.28,611.875 L 210.584,611.875 C 210.584,611.875,210.584,611.875,210.584,611.875 L 210.584,611.375 C 210.584,611.375,210.584,611.375,210.584,611.375 Z" fill="#e2e2e2" />
+<text x="210.584" y="637" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000" font-weight="bold">Spanish</text>
+<circle cx="471.53" cy="633.5" r="3.75" fill="#2b87c4"/>
+<circle cx="481.53" cy="633.5" r="3.75" fill="#2b87c4"/>
+<circle cx="491.53" cy="633.5" r="3.75" fill="#2b87c4"/>
+<circle cx="501.53" cy="633.5" r="3.75" fill="#2b87c4"/>
+<circle cx="511.53" cy="633.5" r="3.75" fill="#2b87c4"/>
+<circle cx="521.53" cy="633.5" r="3.75" fill="#2b87c4"/>
+<circle cx="531.53" cy="633.5" r="3.75" fill="#2b87c4"/>
+<circle cx="541.53" cy="633.5" r="3.75" fill="#2b87c4"/>
+<circle cx="551.53" cy="633.5" r="3.75" fill="#95c3e1"/>
+<circle cx="561.53" cy="633.5" r="3.75" fill="#95c3e1"/>
+<text x="210.584" y="670.8125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="15px" fill="#2b87c4" font-weight="bold">Hobbies&#xA0;</text>
+<text x="273.92384375" y="670.8125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="15px" fill="#2b87c4" font-weight="bold">and&#xA0;</text>
+<text x="304.7588046875" y="670.8125" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="15px" fill="#2b87c4" font-weight="bold">Interests</text>
+<path d="M 210.584,680.25 L 565.28,680.25 C 565.28,680.25,565.28,680.25,565.28,680.25 L 565.28,680.75 C 565.28,680.75,565.28,680.75,565.28,680.75 L 210.584,680.75 C 210.584,680.75,210.584,680.75,210.584,680.75 L 210.584,680.25 C 210.584,680.25,210.584,680.25,210.584,680.25 Z" fill="#e2e2e2" />
+<path d="M 210.584,698.875 L 218.084,698.875 C 218.084,698.875,218.084,698.875,218.084,698.875 L 218.084,706.375 C 218.084,706.375,218.084,706.375,218.084,706.375 L 210.584,706.375 C 210.584,706.375,210.584,706.375,210.584,706.375 L 210.584,698.875 C 210.584,698.875,210.584,698.875,210.584,698.875 Z" fill="#2b87c4" />
+<text x="223.084" y="705.875" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Photography</text>
+<path d="M 210.584,722.625 L 218.084,722.625 C 218.084,722.625,218.084,722.625,218.084,722.625 L 218.084,730.125 C 218.084,730.125,218.084,730.125,218.084,730.125 L 210.584,730.125 C 210.584,730.125,210.584,730.125,210.584,730.125 L 210.584,722.625 C 210.584,722.625,210.584,722.625,210.584,722.625 Z" fill="#2b87c4" />
+<text x="223.084" y="729.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Playing&#xA0;</text>
+<text x="258.660171875" y="729.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">in&#xA0;</text>
+<text x="269.2216953125" y="729.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">a&#xA0;</text>
+<text x="277.5615390625" y="729.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Recreational&#xA0;</text>
+<text x="336.4824375" y="729.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Basketball&#xA0;</text>
+<text x="385.398453125" y="729.625" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">League</text>
+<path d="M 210.584,746.375 L 218.084,746.375 C 218.084,746.375,218.084,746.375,218.084,746.375 L 218.084,753.875 C 218.084,753.875,218.084,753.875,218.084,753.875 L 210.584,753.875 C 210.584,753.875,210.584,753.875,210.584,753.875 L 210.584,746.375 C 210.584,746.375,210.584,746.375,210.584,746.375 Z" fill="#2b87c4" />
+<text x="223.084" y="753.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Coaching&#xA0;</text>
+<text x="268.113296875" y="753.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Youth&#xA0;</text>
+<text x="297.0244296875" y="753.375" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="#000000">Basketball</text>
+<text x="269.49791015625" y="829.89" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black" fill-opacity="0.25">©</text>
+<a href="https://www.jobseeker.com" target="_blank"><text x="279.64439453125" y="829.89" font-family="LiberationSans,Helvetica,Arial,sans-serif" font-size="10px" fill="black" fill-opacity="0.25">Jobseeker</text></a>
+</svg>

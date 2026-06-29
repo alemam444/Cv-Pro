@@ -1,0 +1,1 @@
+ALTER TABLE public.cv_audits ADD COLUMN IF NOT EXISTS report_lang TEXT NOT NULL DEFAULT 'ar' CHECK (report_lang IN ('ar','en'));

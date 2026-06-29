@@ -1,0 +1,1 @@
+REVOKE UPDATE (subscription_plan, subscription_expires_at, is_banned) ON public.profiles FROM authenticated, anon;

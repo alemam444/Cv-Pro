@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX IF NOT EXISTS jobs_source_job_id_original_key ON public.jobs (source, job_id_original) WHERE job_id_original IS NOT NULL;

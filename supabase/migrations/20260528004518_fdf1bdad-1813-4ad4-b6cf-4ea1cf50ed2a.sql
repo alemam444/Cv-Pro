@@ -1,0 +1,1 @@
+ALTER TABLE public.cv_audits ADD COLUMN IF NOT EXISTS cv_text text;
